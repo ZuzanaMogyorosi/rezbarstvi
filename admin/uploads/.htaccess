@@ -1,0 +1,10 @@
+# Blokuj spuštění skriptů v uploads
+RemoveHandler .php .phtml .php3 .php4 .php5 .php7 .php8
+RemoveType .php .phtml .php3 .php4 .php5 .php7 .php8
+php_flag engine off
+Options -ExecCGI
+<FilesMatch "\\.(php|phtml|php[0-9])$">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
+

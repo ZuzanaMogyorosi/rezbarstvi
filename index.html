@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="cs">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Úvodní stránka – Tesařství</title>
+		<script
+			src="https://kit.fontawesome.com/00ce6104a5.js"
+			crossorigin="anonymous"
+		></script>
+		<link rel="stylesheet" href="css/style.css" />
+	</head>
+	<body>
+		<header>
+			<div class="navigace">
+				<a
+					class="logo"
+					href="#uvod"
+					aria-label="Domů – Řezbářství / Tesařství Michal Vičík"
+				>
+					<div class="logo-znak">
+						<img
+							src="images/logo_vicik_bezPisma.png"
+							alt="Logo Michal Vičík - řezbářství, tesařství"
+						/>
+					</div>
+					<span>Řezbářství / Tesařství Michal Vičík</span>
+				</a>
+
+				<ul class="links">
+					<li><a href="/sluzby.html">Služby</a></li>
+					<li><a href="#ukazky">Ukázky práce</a></li>
+					<li><a href="#kontakt">Kontakt</a></li>
+				</ul>
+
+				<button
+					class="toggle-btn"
+					type="button"
+					aria-label="Otevřít menu"
+				>
+					<i class="fa-solid fa-bars"></i>
+				</button>
+
+				<div class="dropdown-menu">
+					<li><a href="/sluzby.html">Služby</a></li>
+					<li><a href="#ukazky">Ukázky práce</a></li>
+					<li><a href="#kontakt">Kontakt</a></li>
+				</div>
+			</div>
+		</header>
+
+		<main id="uvod" class="hero">
+			<div class="kontejner hero-mřížka">
+				<div class="hero-obrazek-wrap">
+					<img
+						class="hero-obrazek"
+						src="images/logo_vicik.png"
+						alt="Ilustrační fotografie dřevěné pergoly"
+						loading="lazy"
+					/>
+				</div>
+				<div>
+					<h1>
+						Vítejte na stránkách věnovaných poctivé řemeslné práci.
+					</h1>
+					<p class="lead">
+						Specializuji se na pergoly na míru (včetně pokládky
+						krytiny), přístřešky pro auta, zahradní stavby a nábytek
+						z masivu.
+					</p>
+				</div>
+			</div>
+		</main>
+
+		<!-- SLUŽBY (připraveno pro Admin: data-collection, data-id u položek) -->
+		<section id="sluzby">
+			<div class="kontejner">
+				<div class="hlavička-sekce">
+					<h2>Služby</h2>
+				</div>
+
+				<div class="mřížka" role="list" data-collection="služby">
+					<!-- Každá karta může mít v budoucnu admin tlačítko pro nahrání fotek (
+                    např. <button class='tlačítko akcent' data-akce='nahrát' data-id='pergoly'>Nahrát fotky</button>) -->
+
+					<article class="karta" role="listitem" data-id="pergoly">
+						<a href="#pergoly">
+							<img
+								src="images/Fotografie0297.jpg"
+								alt="Pergoly na míru – ilustrační foto"
+								loading="lazy"
+							/>
+							<div class="karta-tělo">
+								<h3>Pergoly na míru (včetně krytiny)</h3>
+								<p>
+									Zakázková výroba pergol, přesné zaměření a
+									montáž.
+								</p>
+							</div>
+						</a>
+					</article>
+
+					<article class="karta" role="listitem" data-id="pristresky">
+						<a href="#pristresky">
+							<img
+								src="images/20150620_150027.jpg"
+								alt="Přístřešky pro auta – ilustrační foto"
+								loading="lazy"
+							/>
+							<div class="karta-tělo">
+								<h3>Přístřešky pro auta</h3>
+								<p>
+									Od jednoduchých po dvojstání, volně stojící
+									i u domu.
+								</p>
+							</div>
+						</a>
+					</article>
+
+					<article
+						class="karta"
+						role="listitem"
+						data-id="zahradni-stavby"
+					>
+						<a href="#zahradni-stavby">
+							<img
+								src="images/20160510_174858.jpg"
+								alt="Zahradní stavby – ilustrační foto"
+								loading="lazy"
+							/>
+							<div class="karta-tělo">
+								<h3>Zahradní stavby</h3>
+								<p>
+									Altány, přístřešky, dekorativní i funkční
+									prvky.
+								</p>
+							</div>
+						</a>
+					</article>
+
+					<article class="karta" role="listitem" data-id="domky">
+						<a href="#domky">
+							<img
+								src="images/Fotografie0403.jpg"
+								alt="Zahradní domky – ilustrační foto"
+								loading="lazy"
+							/>
+							<div class="karta-tělo">
+								<h3>Domky</h3>
+								<p>
+									Úložné, nářaďové i rekreační domky na míru.
+								</p>
+							</div>
+						</a>
+					</article>
+
+					<article class="karta" role="listitem" data-id="dilny">
+						<a href="#dilny">
+							<img
+								src="images/Fotografie0651.jpg"
+								alt="Dílny – ilustrační foto"
+								loading="lazy"
+							/>
+							<div class="karta-tělo">
+								<h3>Dílny</h3>
+								<p>
+									Praktické dílny s promyšleným uspořádáním.
+								</p>
+							</div>
+						</a>
+					</article>
+
+					<article class="karta" role="listitem" data-id="garaze">
+						<a href="#garaze">
+							<img
+								src="images/20150620_150027.jpg"
+								alt="Garáže – ilustrační foto"
+								loading="lazy"
+							/>
+							<div class="karta-tělo">
+								<h3>Garáže</h3>
+								<p>
+									Jednostání i dvojgaráže v dřevěné
+									konstrukci.
+								</p>
+							</div>
+						</a>
+					</article>
+
+					<article class="karta" role="listitem" data-id="drevniky">
+						<a href="#drevniky">
+							<img
+								src="images/placeholder-drevniky.jpg"
+								alt="Dřevníky – ilustrační foto"
+								loading="lazy"
+							/>
+							<div class="karta-tělo">
+								<h3>Dřevníky</h3>
+								<p>Estetické a vzdušné skladování paliva.</p>
+							</div>
+						</a>
+					</article>
+
+					<article class="karta" role="listitem" data-id="terasy">
+						<a href="#terasy">
+							<img
+								src="images/placeholder-terasy.jpg"
+								alt="Terasy – ilustrační foto"
+								loading="lazy"
+							/>
+							<div class="karta-tělo">
+								<h3>Terasy</h3>
+								<p>
+									Masivní dřevěné terasy – návrh, výroba,
+									montáž.
+								</p>
+							</div>
+						</a>
+					</article>
+
+					<article class="karta" role="listitem" data-id="posedeni">
+						<a href="#posedeni">
+							<img
+								src="images/placeholder-posedeni.jpg"
+								alt="Zahradní posezení – ilustrační foto"
+								loading="lazy"
+							/>
+							<div class="karta-tělo">
+								<h3>Posezení</h3>
+								<p>
+									Pergoly se sezením, lavice a stoly z masivu.
+								</p>
+							</div>
+						</a>
+					</article>
+
+					<article class="karta" role="listitem" data-id="hriste">
+						<a href="#hriste">
+							<img
+								src="images/placeholder-hriste.jpg"
+								alt="Dětská hřiště – ilustrační foto"
+								loading="lazy"
+							/>
+							<div class="karta-tělo">
+								<h3>Dětská hřiště</h3>
+								<p>
+									Bezpečná sestava na míru prostoru a věku
+									dětí.
+								</p>
+							</div>
+						</a>
+					</article>
+
+					<article class="karta" role="listitem" data-id="houpacky">
+						<a href="#houpacky">
+							<img
+								src="images/placeholder-houpacky.jpg"
+								alt="Houpačky – ilustrační foto"
+								loading="lazy"
+							/>
+							<div class="karta-tělo">
+								<h3>Houpačky</h3>
+								<p>
+									Samostatné i součásti hřiště, robustní
+									konstrukce.
+								</p>
+							</div>
+						</a>
+					</article>
+
+					<article class="karta" role="listitem" data-id="udirny">
+						<a href="#udirny">
+							<img
+								src="images/placeholder-udirny.jpg"
+								alt="Udírny – ilustrační foto"
+								loading="lazy"
+							/>
+							<div class="karta-tělo">
+								<h3>Udírny</h3>
+								<p>Tradiční vzhled a funkční provedení.</p>
+							</div>
+						</a>
+					</article>
+
+					<article
+						class="karta"
+						role="listitem"
+						data-id="drevostavby"
+					>
+						<a href="#drevostavby">
+							<img
+								src="images/placeholder-drevostavby.jpg"
+								alt="Menší dřevostavby – ilustrační foto"
+								loading="lazy"
+							/>
+							<div class="karta-tělo">
+								<h3>Menší dřevostavby</h3>
+								<p>
+									Zakázková tvorba dle požadavků a prostoru.
+								</p>
+							</div>
+						</a>
+					</article>
+
+					<article
+						class="karta"
+						role="listitem"
+						data-id="venkovni-kuchyne"
+					>
+						<a href="#venkovni-kuchyne">
+							<img
+								src="images/placeholder-kuchyne.jpg"
+								alt="Venkovní kuchyně – ilustrační foto"
+								loading="lazy"
+							/>
+							<div class="karta-tělo">
+								<h3>Venkovní kuchyně</h3>
+								<p>
+									Gril, úložné prostory, pracovní plochy na
+									míru.
+								</p>
+							</div>
+						</a>
+					</article>
+
+					<article
+						class="karta"
+						role="listitem"
+						data-id="masiv-nabytek"
+					>
+						<a href="#masiv-nabytek">
+							<img
+								src="images/placeholder-nabytek.jpg"
+								alt="Nábytek z masivu – ilustrační foto"
+								loading="lazy"
+							/>
+							<div class="karta-tělo">
+								<h3>Nábytek z masivu</h3>
+								<p>Stoly, lavice, police i atypické kusy.</p>
+							</div>
+						</a>
+					</article>
+				</div>
+			</div>
+		</section>
+
+		<!-- UKÁZKY PRÁCE -->
+		<section id="ukazky">
+			<div class="kontejner">
+				<div class="hlavička-sekce">
+					<h2>Ukázky práce</h2>
+				</div>
+
+				<div class="galerie" id="galerie"></div>
+			</div>
+		</section>
+
+		<!-- KONTAKT + MAPA.CZ -->
+		<section id="kontakt">
+			<div class="kontejner">
+				<div class="hlavička-sekce">
+					<h2>Kontakt</h2>
+					<p>
+						Napište nebo zavolejte, domluvíme detaily Vaší zakázky.
+					</p>
+				</div>
+
+				<div class="seznam">
+					<div class="položka"><strong>Michal Vičík</strong></div>
+					<div class="položka">
+						Adresa (korespondeční): Kašava 349
+					</div>
+					<div class="položka">IČ: 22506136</div>
+					<div class="položka">
+						Tel.: <a href="tel:+420774841503">774 841 503</a>
+					</div>
+					<div class="položka">
+						E‑mail:
+						<a href="mailto:michalvicik@gmail.com"
+							>michalvicik@gmail.com</a
+						>
+					</div>
+					<div class="položka">Oblast: Zlínský kraj</div>
+					<div class="položka" style="color: var(--barva-text-sek)">
+						Živnostenský list vydal Magistrát města Zlína, odbor
+						živnostenský, dne 22. 1. 2025. Podnikatel je zapsán v
+						živnostenském rejstříku.
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- POPTÁVKOVÝ FORMULÁŘ (připravené pro bezpečný PHP backend) -->
+		<section id="poptavka">
+			<div class="kontejner">
+				<div class="hlavička-sekce">
+					<h2>Poptávka</h2>
+					<p>
+						Pošlete nezávaznou poptávku – ozvu se zpět co nejdřív.
+					</p>
+				</div>
+
+				<form
+					id="form-poptavka"
+					class="formular"
+					method="post"
+					action="/poptavka.php"
+					autocomplete="on"
+					novalidate
+				>
+					<!-- OCHRANY (kontroluje hlavně backend) -->
+					<input type="hidden" name="csrf" id="csrf-token" value="" />
+					<!-- CSRF token doplní server -->
+					<input
+						type="hidden"
+						name="form_time"
+						id="form-time"
+						value=""
+					/>
+					<!-- čas zobrazení pro anti-bot -->
+					<div class="honeypot" aria-hidden="true">
+						<label for="hp-web">Nechte prázdné</label>
+						<input id="hp-web" type="text" name="web" value="" />
+						<!-- musí zůstat prázdné -->
+					</div>
+
+					<div class="radka">
+						<div class="pole">
+							<label for="jmeno">Jméno a příjmení *</label>
+							<input
+								id="jmeno"
+								name="jmeno"
+								type="text"
+								required
+								minlength="2"
+								maxlength="80"
+								autocomplete="name"
+							/>
+						</div>
+						<div class="pole">
+							<label for="email">E‑mail *</label>
+							<input
+								id="email"
+								name="email"
+								type="email"
+								required
+								inputmode="email"
+								maxlength="120"
+								autocomplete="email"
+							/>
+						</div>
+					</div>
+
+					<div class="radka">
+						<div class="pole">
+							<label for="telefon">Telefon</label>
+							<input
+								id="telefon"
+								name="telefon"
+								type="tel"
+								inputmode="tel"
+								pattern="[+0-9\s-]{6,}"
+								maxlength="30"
+								autocomplete="tel"
+							/>
+						</div>
+						<div class="pole">
+							<label for="sluzba">Typ služby *</label>
+							<select id="sluzba" name="sluzba" required>
+								<option value="" selected disabled>
+									Vyberte…
+								</option>
+								<option>Pergola na míru</option>
+								<option>Přístřešek pro auto</option>
+								<option>Zahradní stavba / domek</option>
+								<option>Terasa / posezení</option>
+								<option>Dětské hřiště / houpačka</option>
+								<option>Udírna</option>
+								<option>Venkovní kuchyně</option>
+								<option>Nábytek z masivu</option>
+								<option>Jiné</option>
+							</select>
+						</div>
+					</div>
+
+					<div class="radka">
+						<div class="pole">
+							<label for="lokalita">Lokalita (město/obec)</label>
+							<input
+								id="lokalita"
+								name="lokalita"
+								type="text"
+								maxlength="80"
+								autocomplete="address-level2"
+							/>
+						</div>
+						<div class="pole">
+							<label for="rozpocet">Orientační rozpočet</label>
+							<input
+								id="rozpocet"
+								name="rozpocet"
+								type="text"
+								maxlength="40"
+								placeholder="např. 80–120 tis."
+							/>
+						</div>
+					</div>
+
+					<div class="pole">
+						<label for="zprava">Vaše zpráva *</label>
+						<textarea
+							id="zprava"
+							name="zprava"
+							required
+							minlength="10"
+							maxlength="2000"
+							rows="6"
+							placeholder="Stručně popište, co potřebujete…"
+						></textarea>
+					</div>
+
+					<div class="pole radka-male">
+						<label class="checkbox">
+							<input
+								type="checkbox"
+								name="kopie"
+								value="1"
+								checked
+							/>
+							<span>Poslat kopii poptávky na můj e‑mail</span>
+						</label>
+					</div>
+
+					<div class="pole radka-male">
+						<label class="checkbox">
+							<input
+								type="checkbox"
+								name="souhlas"
+								value="1"
+								required
+							/>
+							<span
+								>Souhlasím se zpracováním údajů pro vyřízení
+								poptávky *</span
+							>
+						</label>
+					</div>
+
+					<div class="akcni">
+						<button
+							type="submit"
+							class="tlacitko akcent"
+							id="odeslat"
+						>
+							Odeslat poptávku
+						</button>
+						<span class="stav" id="stav"></span>
+					</div>
+				</form>
+			</div>
+		</section>
+
+		<footer>
+			<div
+				class="kontejner"
+				style="
+					display: flex;
+					justify-content: space-between;
+					gap: 12px;
+					flex-wrap: wrap;
+				"
+			>
+				<span
+					>© <span id="rok"></span> Řezbářství / Tesařství Michal
+					Vičík</span
+				>
+
+				<div style="display: flex; gap: 12px">
+					<a class="tlačítko" href="/admin/index.php" rel="nofollow"
+						>Admin</a
+					>
+					<a
+						class="tlačítko akcent"
+						href="#uvod"
+						aria-label="Zpět nahoru"
+						>Zpět nahoru ↑</a
+					>
+				</div>
+			</div>
+		</footer>
+		<script src="js/script.js"></script>
+	</body>
+</html>
