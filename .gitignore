@@ -1,2 +1,5 @@
 .DS_Store
 .env
+data/*.sqlite
+admin/uploads/*
+!admin/uploads/.htaccess
